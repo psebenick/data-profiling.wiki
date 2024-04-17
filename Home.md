@@ -1,3 +1,8 @@
+# **Objectives**
+* Capture critical elements of technical meta data of relational databases
+* Utilize a set of templates (SQL queries/scripts) that can be tailored to collect required data
+* Results should be retained in a common, quarriable format
+
 # **Data profiling is a process**
 Data Profiling generally consists of a series of steps that dig deeper and deeper into the details of the data sets. The high level steps in the data profile process are:
 
@@ -13,4 +18,4 @@ Data Profiling generally consists of a series of steps that dig deeper and deepe
 Objectives:
 Capture critical elements of technical meta data of relational databases
 Utilize a set of templates (SQL queries/scripts) that can be tailored to collect required data
-Results should be retained in a common, quarriable forma 
+Results should be retained in a common, quarriable format
