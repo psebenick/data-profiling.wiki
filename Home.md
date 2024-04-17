@@ -8,3 +8,9 @@ Data Profiling generally consists of a series of steps that dig deeper and deepe
 
 
 ![image](https://github.com/psebenick/data-profiling/assets/13892051/24c40f25-00b7-45e9-8f08-cbd50fa2b3c8)
+
+
+Objectives:
+Capture critical elements of technical meta data of relational databases
+Utilize a set of templates (SQL queries/scripts) that can be tailored to collect required data
+Results should be retained in a common, quarriable forma 
